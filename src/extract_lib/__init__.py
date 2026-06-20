@@ -4,6 +4,7 @@ from . import resolver
 from . import pipeline
 from . import evidence_graph
 from . import benchmark
+from . import reconcile
 from .normalize import number, scale, sign
 from .readers import ixbrl, pdf_tables
 
@@ -21,4 +22,5 @@ __all__ = [
     "pipeline",
     "evidence_graph",
     "benchmark",
+    "reconcile",
 ]
